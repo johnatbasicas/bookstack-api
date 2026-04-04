@@ -1,38 +1,24 @@
 # bookstack-api
+**Type:** Internal (Infrastructure) | **Status:** Active
 
-## Project Info
-- Created: 2026-03-08
-- Status: Active
+## About
+BookStack — ALAI knowledge wiki. Laravel PHP app deployed at https://docs.basicconsulting.no (Azure VM). Local dev via Docker.
 
-## Structure (17 Sections)
-This project follows the standard template. See directories:
-docs/, frontend/, backend/, mobile/, ai/, infrastructure/, test/,
-marketing/, sales/, support/, security/, backup/, legal/, design/,
-rnd/, team/
+## Key Paths
+- **Root:** ~/projects/bookstack-api/
+- docker-compose.yml — local dev setup
+- resources/ — views, themes
+- docs/ — BookStack documentation
 
-## CC (Claude Code / GOTCHA)
-- Goals: .claude/goals/ (what this project needs to achieve)
-- Args: .claude/args/config.json (behavioral settings for this project)
-- Context: .claude/context/ (domain knowledge)
-- Hard-prompts: .claude/hard-prompts/ (reusable prompt templates)
-- Hooks: .claude/hooks/ (project-specific deterministic gates)
-- Agents: .claude/agents/ (project-specific agent definitions)
-- Commands: .claude/commands/ (project-specific slash commands)
-
-## System Tools (shared, DO NOT duplicate)
-- Tasks: ~/system/tools/task.sh
-- Memory: node ~/system/tools/memory-lookup.js "query"
-- Email: node ~/system/tools/mail.js
-- Deploy: ~/system/tools/deploy/deploy-master.sh
-- Security check: node ~/system/tools/security.js check <path>
-- Full manifest: ~/system/tools/manifest.md
+## Tech Stack
+- Laravel (PHP) + BookStack
+- Docker Compose (dev)
+- Production: Azure VM (https://docs.basicconsulting.no)
 
 ## Rules
-Global rules apply: ~/system/rules/
-Project-specific rules below:
+1. Production is on Azure VM — local is DEV ONLY
+2. NEVER commit secrets or API keys
+3. Theme changes go in resources/
 
 ---
-
-## Boundaries
-This project is a self-contained entity.
-If something doesn't belong inside this project's borders, STOP and ask Alem.
+> Boundaries: NEVER write outside ~/projects/bookstack-api/. Global rules: ~/system/rules/
